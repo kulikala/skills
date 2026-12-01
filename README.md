@@ -21,7 +21,7 @@ Each plugin adds skills to your agent. A skill is a set of instructions that the
 
 ## Installation
 
-Choose the section for the agent you use. The marketplace is named `kulikala`, so each plugin is installed as `<plugin>@kulikala`. Run the install command once for each plugin you want.
+Choose the section for the agent you use. The marketplace is named `kulikala-skills`, so each plugin is installed as `<plugin>@kulikala-skills`. Run the install command once for each plugin you want.
 
 ### Claude Code
 
@@ -32,14 +32,14 @@ Run these commands inside Claude Code. Replace `wakariyasu` with the plugin you 
 
 ```text
 /plugin marketplace add kulikala/skills
-/plugin install wakariyasu@kulikala
+/plugin install wakariyasu@kulikala-skills
 ```
 
 To update a plugin to the latest version, run these commands in a terminal, then restart Claude Code.
 
 ```sh
-claude plugin marketplace update kulikala
-claude plugin update wakariyasu@kulikala
+claude plugin marketplace update kulikala-skills
+claude plugin update wakariyasu@kulikala-skills
 ```
 
 </details>
@@ -62,7 +62,7 @@ Run these commands in a terminal. Replace `wakariyasu` with the plugin you want.
 
 ```sh
 codex plugin marketplace add kulikala/skills
-codex plugin add wakariyasu@kulikala
+codex plugin add wakariyasu@kulikala-skills
 ```
 
 You can also run `/plugins` inside Codex and install the plugins from the list. Codex loads plugins when a session starts, so start a new session to use a plugin you have just installed.
@@ -70,8 +70,8 @@ You can also run `/plugins` inside Codex and install the plugins from the list. 
 To update a plugin to the latest version, refresh the marketplace, then run the same `codex plugin add` command again.
 
 ```sh
-codex plugin marketplace upgrade kulikala
-codex plugin add wakariyasu@kulikala
+codex plugin marketplace upgrade kulikala-skills
+codex plugin add wakariyasu@kulikala-skills
 ```
 
 </details>

@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "kulikala",
+  "name": "kulikala-skills",
   "description": "Plugins for AI agents published by Kaz Namba",
   "owner": {
     "name": "Kaz Namba"
