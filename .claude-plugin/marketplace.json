@@ -1,0 +1,60 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kulikala",
+  "description": "Plugins for AI agents published by Kaz Namba",
+  "owner": {
+    "name": "Kaz Namba"
+  },
+  "plugins": [
+    {
+      "name": "wakariyasu",
+      "description": "Makes the agent write reports, questions and documents that someone who has not followed its work can understand",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kulikala/wakariyasu.git"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/kulikala/wakariyasu",
+      "license": "MIT"
+    },
+    {
+      "name": "kabeuchi",
+      "description": "Turns the agent into a sounding board for complex problems: it asks about the intent behind your request, looks at the problem from a wider angle, and agrees on goals and a plan with you before it produces anything",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kulikala/kabeuchi.git"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/kulikala/kabeuchi",
+      "license": "MIT"
+    },
+    {
+      "name": "kikitori",
+      "description": "Teaches the agent to use the kikitori command, which transcribes Japanese meeting recordings on your own computer, with speaker labels",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kulikala/kikitori.git",
+        "path": "skills"
+      },
+      "strict": false,
+      "skills": ["./kikitori"],
+      "category": "productivity",
+      "homepage": "https://github.com/kulikala/kikitori",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "utfpack",
+      "description": "Teaches the agent to use utfpack, which packs data files into one compact text string for a web page and decodes them in the browser",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kulikala/utfpack.git",
+        "path": "skills"
+      },
+      "strict": false,
+      "skills": ["./utfpack"],
+      "category": "development",
+      "homepage": "https://github.com/kulikala/utfpack",
+      "license": "MIT"
+    }
+  ]
+}
