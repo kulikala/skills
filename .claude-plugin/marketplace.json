@@ -29,6 +29,17 @@
       "license": "MIT"
     },
     {
+      "name": "kakkoo-ui",
+      "description": "Helps the agent design websites that visitors remember, from landing pages to corporate, brand and careers sites, and keeps app UI restrained",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kulikala/kakkoo-ui.git"
+      },
+      "category": "design",
+      "homepage": "https://github.com/kulikala/kakkoo-ui",
+      "license": "MIT"
+    },
+    {
       "name": "kikitori",
       "description": "Teaches the agent to use the kikitori command, which transcribes Japanese meeting recordings on your own computer, with speaker labels",
       "source": {

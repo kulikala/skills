@@ -12,6 +12,7 @@ Each plugin adds skills to your agent. A skill is a set of instructions that the
 |---|---|---|
 | `wakariyasu` | Makes the agent write its reports, questions and documents so that a reader who has not followed the agent's work can understand them | [kulikala/wakariyasu](https://github.com/kulikala/wakariyasu) |
 | `kabeuchi` | Has the agent think through a complex problem with you before it builds anything: it asks about the intent behind your request, looks at the problem from a wider angle, and agrees on goals and a plan with you | [kulikala/kabeuchi](https://github.com/kulikala/kabeuchi) |
+| `kakkoo-ui` | Helps the agent design websites that visitors remember, from landing pages to corporate, brand and careers sites, and keeps app UI restrained | [kulikala/kakkoo-ui](https://github.com/kulikala/kakkoo-ui) |
 | `kikitori` | Teaches the agent to use the kikitori command, which transcribes Japanese meeting recordings on your own computer, with speaker labels | [kulikala/kikitori](https://github.com/kulikala/kikitori) |
 | `utfpack` | Teaches the agent to use utfpack, a library and command that packs data files into one compact text string for a web page, and turns the string back into the files in the browser | [kulikala/utfpack](https://github.com/kulikala/utfpack) |
 
@@ -77,4 +78,4 @@ codex plugin add wakariyasu@kulikala
 
 ## License
 
-The marketplace file is available under the [MIT License](LICENSE). Each plugin has its own license, stated in its repository: `kikitori` uses the Apache License 2.0, and `wakariyasu`, `kabeuchi` and `utfpack` use the MIT License.
+The marketplace file is available under the [MIT License](LICENSE). Each plugin has its own license, stated in its repository: `kikitori` uses the Apache License 2.0, and `wakariyasu`, `kabeuchi`, `kakkoo-ui` and `utfpack` use the MIT License.
